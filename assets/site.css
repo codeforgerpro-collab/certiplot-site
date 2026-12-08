@@ -324,17 +324,6 @@ form.st-form .msg{color:var(--bad);font-size:14px;min-height:0;margin:0}
 ul.locked li:last-child{border-bottom:0}ul.locked svg{color:var(--accent-ink);margin-inline-end:6px}
 .pro-tab td.small{white-space:nowrap}
 .pro-line{border-top:1px solid var(--line);padding-top:10px;margin-top:22px}
-.hr-pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
-.hr-chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font:inherit;cursor:pointer}
-.hr-chip.on{background:var(--ink);color:var(--bg,#fff);border-color:var(--ink)}
-.hr-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.hr-card{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:14px 18px}.hr-card h2{font-size:19px;margin:4px 0 8px}
-.hr-card[hidden]{display:none}.hr-st{margin:0;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
-.st-open .hr-st{color:#1d7a3a}.st-announced .hr-st{color:#9a6a00}.st-ongoing .hr-st{color:#2a5d9f}.st-closed{opacity:.65}.st-closed .hr-st{color:#777}
-.hr-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0}.hr-foot a{margin-inline-start:auto;font-weight:600}
-.hr-tag{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
-.hr-stale{border-inline-start:4px solid #c0392b;padding:8px 12px;background:var(--card)}
-@media print{.hr-pick{display:none}.hr-card[hidden]{display:block}}
 /* ---- answers under "What buyers ask" and the help corner */
 .qa{border-bottom:1px solid var(--line)}.qa summary{cursor:pointer;padding:7px 0;font-weight:600;list-style:none;display:flex;gap:8px;align-items:baseline}
 .qa summary::-webkit-details-marker{display:none}.qa summary::before{content:"+";color:var(--accent-ink);font-weight:800;width:14px;flex:none}
